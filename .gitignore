@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.codex/
+
+# 数据与答题结果不上传（含真实校园坐标 / 问卷答题数据）
+external/
+out/batch*_answers*.xlsx
+out_log*.txt
+predict_log.txt
